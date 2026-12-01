@@ -46,8 +46,8 @@ My research interests lie in VLM, Agents and AI Scientists, now I'm trying my be
 
 
 # 🔥 News
-- *2026.05* 🎉🎉 [ResearchClawBench](https://internscience.github.io/ResearchClawBench-Home/) is accepted by ICML 2026. See you in Montréal🇨🇦!
-- *2026.05* 🎉🎉 [BEAKER](https://arxiv.org/abs/2611.06911) (Spotlight) and [Frontier-Eng](https://lab.einsia.ai/frontier-eng/) is accepted by NIPS 2026. See you in Sydney🇦🇺!
+- *2026.12* 🎉🎉 [ResearchClawBench](https://internscience.github.io/ResearchClawBench-Home/) is accepted by ICML 2026. See you in Montréal🇨🇦!
+- *2026.09* 🎉🎉 [BEAKER](https://arxiv.org/abs/2611.06911) (Spotlight) and [Frontier-Eng](https://lab.einsia.ai/frontier-eng/) is accepted by NIPS E&D 2026. See you in Sydney🇦🇺!
 - *2026.05* 🎉🎉 [VBVR](https://video-reason.com/) is accepted by ICML 2026. See you in Seoul🇰🇷!
 - *2026.03* 🎉🎉 [ConstancyBench](https://arxiv.org/abs/2502.10273) is accepted by ES-Reasoning @ ICLR 2026. See you in Brazil🇧🇷!
 - *2026.01* 🎉🎉 [MM-HELIX](https://mm-helix.github.io/) is accepted by ICLR 2026. See you in Brazil🇧🇷!
